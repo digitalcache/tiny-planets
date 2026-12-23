@@ -1,0 +1,9 @@
+{
+  "name": "tiny-planets",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Eight tiny 3D planets you can spin, each with a stunt",
+  "scripts": {
+    "dev": "python -m http.server 4174 --directory public"
+  }
+}
